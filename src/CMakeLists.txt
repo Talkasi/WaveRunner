@@ -31,7 +31,7 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         controlpanel.h controlpanel.cpp
         renderer.h renderer.cpp
         scenewidget.h scenewidget.cpp
-        ./resource/res.qrc
+        ./res/res.qrc
     )
 
 # Define target properties for Android with Qt 6 as:
