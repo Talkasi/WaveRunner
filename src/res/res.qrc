@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/res">
+        <file>ship_5_472.stl</file>
+        <file>ship_128_164.stl</file>
+        <file>simple_boat.stl</file>
+    </qresource>
+</RCC>
